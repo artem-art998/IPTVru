@@ -45,8 +45,6 @@ https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
 #EXTINF:-1,TVM3 (музыка)
 https://tvm3.vedge.infomaniak.com/livecast/tvm3/playlist.m3u8
-#EXTINF:-1,DeepHouse District (музыка)
-https://eu-nl-012.worldcast.tv/dancetelevisiontwo/dancetelevisiontwo.m3u8
 #EXTINF:-1,Беларусь 1 (HD ready)
 https://edge55.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/chunklist_w_b1460000_sleng.m3u8
 #EXTINF:-1,Беларусь 24 (HD)
@@ -169,10 +167,6 @@ https://hls.tv.3angels.ru/stream.m3u8
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/mono.ts.m3u8
 #EXTINF:-1,ОСН ТВ
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
-#EXTINF:-1,IPTVPLAY МультСказки HD
-http://5.188.158.65:4040/IPTVPLAYMultSkazki.tv/video.m3u8?token=lqRGka5-YwwqF0
-#EXTINF:-1,IPTVPLAY Великая Отечественная HD
-http://5.188.158.65:4040/IPTVPLAYVOV.tv/video.m3u8?token=lqRGka5-YwwqF0
 #EXTINF:-1,Австрия
 http://stream1.panocloud.com/KlagenfurtNeuerPlatz/KlagenfurtNeuerPlatz.stream/playlist.m3u8
 #EXTINF:-1,Канада
@@ -187,12 +181,8 @@ https://hoktastream1.webcamera.pl/wroclaw_przed_cam_16c68e/wroclaw_przed_cam_16c
 http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1,Крик-ТВ
 http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
-#EXTINF:-1,RTN (на русском)
-http://4.59.210.197:8815/udp/127.0.0.1:6002
 #EXTINF:-1,FON Music
 https://tntm.mediacdn.ru/cdn/tntmusic/tracks-v2a1/mono.ts.m3u8?filter.tracks=v1v2v3v4v5a1
-#EXTINF:-1,Мосфильм. Золотая коллекция
-http://178.134.1.158:8081/mosfilm/index.m3u8
 #EXTINF:-1,Ретро
 http://176.118.197.101/Retro/index.m3u8
 #EXTINF:-1,Русский иллюзион
@@ -247,7 +237,7 @@ https://stream8.cinerama.uz/1445/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1413/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Радость моя (576p)
 https://radm.mediacdn.ru/cdn/radost/playlist.m3u8
-#EXTINF:-1,Волжский Плюс FHD
+#EXTINF:-1,Волжский Плюс (web cam).
 http://flussonic.powernet.com.ru:8080/volplus/index.fmp4.m3u8
 #EXTINF:-1,Москва. Доверие
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
@@ -267,14 +257,10 @@ http://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m
 https://streamcdnb4-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/chunklist_b2428000.m3u8
 #EXTINF:-1,Kronehit HD
 https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
-#EXTINF:-1,FAN
-http://31.210.208.171:8080/fan/index.m3u8?token=+W2MSER
 #EXTINF:-1,World Fashion Channel
 http://live-3.otcnet.ru/wfcrus/index.m3u8
 #EXTINF:-1,World Fashion Channel HD
 http://cdn.wfc.tv/cdn/stream-rus-1080p.m3u8
-#EXTINF:-1,Бокс ТВ
-http://31.210.208.171:8080/box_tv/index.m3u8?token=+W2MSER
 #EXTINF:-1,Матч! HD
 http://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
 #EXTINF:-1,viju+ Sport
@@ -343,8 +329,6 @@ http://citycams.pskovline.ru:8080/cam13/index.m3u8
 http://live.idnes.cz/slow/planespotting_720p/playlist.m3u8
 #EXTINF:-1,Russia RTR CIS [Geo-blocked]
 https://stream.smotrim.ru/hls/planeta_rtr_sng/playlist.m3u8?entity=channel&id=512&sign=2abaa592de074d65809a10b6bacc4410
-#EXTINF:-1,Cinema
-http://194.152.35.17/cinema/index.m3u8
 #EXTINF:-1,Успех
 https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
 #EXTINF:-1,Kino TV
@@ -367,8 +351,6 @@ https://cityeden.catcast.tv/content/38354/index.m3u8?password=loganet
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8
 #EXTINF:-1,88 STEREO TV
 http://k3.usastreams.com/CableLatino/88stereo/playlist.m3u8
-#EXTINF:-1,Terra Incognita
-http://178.124.153.123:44400/terra
 #EXTINF:-1,OPEN Rotterdam
 https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/chunklist.m3u8
 #EXTINF:-1,RUTUBE TV
@@ -437,8 +419,6 @@ http://tv.ttk.mx:9156
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA1HD.m3u8
 #EXTINF:-1,Музыка первого
 http://tv.ttk.mx:9078
-#EXTINF:-1,Первый космический HD
-https://stream1.cinerama.uz/1415/tracks-v1a1/mono.m3u8
 #EXTINF:-1,СМОТРИМ 100% ЛЮБОВЬ
 http://dmi3y-tv.online/hls/smotrim/CH_LYUBOV.m3u8
 #EXTINF:-1,СМОТРИМ 100% ЛЮБОВЬ HD
@@ -451,10 +431,6 @@ http://dmi3y-tv.online/hls/smotrim/CH_MUZHSKOEHD.m3u8
 http://dmi3y-tv.online/hls/smotrim/CH_CLASSICA.m3u8
 #EXTINF:-1,СМОТРИМ 100% КЛАССИКА HD
 http://dmi3y-tv.online/hls/smotrim/CH_CLASSICAHD.m3u8
-#EXTINF:-1,TV1000 HD
-http://dmi3y-tv.online/hls/CH_TV1000HD.m3u8
-#EXTINF:-1,TV1000 ACTION HD
-http://dmi3y-tv.online/hls/CH_TV1000ACTIONHD.m3u8
 #EXTINF:-1,СМОТРИМ 100% ПРАЗДНИК
 http://dmi3y-tv.online/hls/smotrim/CH_PRAZDNIK.m3u8
 #EXTINF:-1,СМОТРИМ 100% ПРАЗДНИК HD
@@ -475,8 +451,6 @@ http://dmi3y-tv.online/hls/CH_PRODVIZHENIE.m3u8
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
 #EXTINF:-1,Югра (1080p)
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
-#EXTINF:-1,Глазами туриста
-http://dmi3y-tv.online/hls/CH_GLAZAMI_TURISTA.m3u8
 #EXTINF:-1,ТБН
 https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
 #EXTINF:-1,Angel TV Russian (720p)
@@ -485,8 +459,6 @@ https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all
 http://89.104.114.24:8080/art/index.m3u8
 #EXTINF:-1,Channel 10 (Russia) (576i)
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
-#EXTINF:-1,Europa Plus TV Belarus (576p)
-http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
 #EXTINF:-1,Prima (Russia) (1080p) (Красноярск)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
 #EXTINF:-1,Rus Губерния (576p) (Хабаровск)
@@ -497,14 +469,12 @@ http://serv25.vintera.tv:8081/test/k16/playlist.m3u8
 https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
 #EXTINF:-1,NTM (720p) [Not 24/7] (Саранск)
 https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:-1,NTS (1080p) [Not 24/7]
+#EXTINF:-1,NTS (1080p) [Not 24/7] (Севастополь)
 https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8
 #EXTINF:-1,Россия 24
 http://dmi3y-tv.online/hls/DVB-T2/CH_RUSSIA24.m3u8
 #EXTINF:-1,Россия 24 HD
 http://dmi3y-tv.online/hls/smotrim/T2/CH_RUSSIA24HD.m3u8
-#EXTINF:-1,КАПИТАН ФАНТАСТИКА
-http://dmi3y-tv.online/hls/CH_KAPITAN_FANTASTIKA.m3u8
 #EXTINF:-1,Первый ряд
 https://kinowalk.hopto.org/perviryad_live
 #EXTINF:-1,Первый Республиканский | ДНР
@@ -515,8 +485,6 @@ https://kinowalk.hopto.org/movietoper_live
 https://live1.1tvcrimea.ru/1tvcrimea.m3u8
 #EXTINF:-1,Supermúsica TV (720p)
 https://backupmaxmedia.hvmultiplay.com/hls/stream4/supermusica.m3u8
-#EXTINF:-1,viju TV1000 novella HD (1080p)
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
 #EXTINF:-1,Дзержинск тв 
 https://v.dzertv.ru:8588/dzertv/live_yandex/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Euronews Russian (720p)
@@ -527,8 +495,6 @@ http://dancehits80.denvs.ru:8080/index.m3u8
 https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
 #EXTINF:-1,Legendarnyy 24
 https://sevas.1tvcrimea.ru/legendarniy24.m3u8
-#EXTINF:-1,UDAR (1080p)
-http://5.188.159.128:8070/udar/index.m3u8
 #EXTINF:-1,365 days TV (576p)
 https://stream8.cinerama.uz/1242/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Da Vinci
@@ -537,14 +503,10 @@ https://stream8.cinerama.uz/1231/tracks-v1a1/mono.m3u8
 https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
 #EXTINF:-1,СТС Kids
 http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
-#EXTINF:-1,Live Music Channel HD (1080p)
-http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
 #EXTINF:-1,Ryzhiy (576i)
 https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 #EXTINF:-1,RTV NOF (WEB)
 http://593aed234297b.streamlock.net:1935/rtvnof2/live/chunklist.m3u8
-#EXTINF:-1,RTV Westerwolde
-http://media.rtvwesterwolde.nl/hls/live/index.m3u8
 #EXTINF:-1,Atomic Academy TV (480p)
 https://atomic.streamnet.ro/academia.m3u8
 #EXTINF:-1,Space Live powered by sen (1080p)
@@ -557,10 +519,6 @@ http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/index.m3u8
 http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8
 #EXTINF:-1,HollywooD (EDTV 576p)
 http://stream2.cinerama.uz/1443/tracks-v1a1/mono.m3u8
-#EXTINF:-1,SHOT TV (EDTV 576p)
-http://31.210.208.171:8080/shottv/index.m3u8?token=+W2MSER
-#EXTINF:-1,Дорама (EDTV 576p)
-https://stream1.cinerama.uz/1273/tracks-v1a1/mono.m3u8
 #EXTINF:-1,CGTN Русский
 https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8
 #EXTINF:-1,TV BRICS
@@ -581,12 +539,6 @@ https://rt-ct-ivan-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_IVAN_IOT/variant.m3u8
 https://atomic.streamnet.ro/atomictv.m3u8
 #EXTINF:-1,Boom TV (1080p)
 https://tvboom.ro/live-tv/live.m3u8
-#EXTINF:-1,City Eden Birma Play [Not 24/7]
-https://cityeden.catcast.tv/content/34364/index.m3u8
-#EXTINF:-1,City Eden Play [Not 24/7]
-https://cityeden.catcast.tv/content/34100/index.m3u8
-#EXTINF:-1,City Eden Sirtaki TV [Not 24/7]
-https://cityeden.catcast.tv/content/46421/index.m3u8
 #EXTINF:-1,DASDING 90.8 (720p)
 https://swrdasdingvr-hls.akamaized.net/hls/live/2018681/dasdingvr/master.m3u8
 #EXTINF:-1,DBM TV (1080p)
@@ -611,25 +563,49 @@ http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
 https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8?version=2
 #EXTINF:-1,1HD Music Television (1080p)
 http://176.118.197.101/1HD/index.m3u8
-#EXTINF:-1,Новое Телевидение
+#EXTINF:-1,Новое Телевидение (Казахстан)
 https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
 #EXTINF:-1,Телекафе
 http://tv.ttk.mx:9081
-#EXTINF:-1,Telecolor Lombardia (1080p) [Not 24/7]
-https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.m3u8
 #EXTINF:-1,Пятница! (+4)
 https://vod.tuva.ru/friday/index.m3u8
 #EXTINF:-1,SONGTV Russia
 https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8
 #EXTINF:-1,Соловьев Live
 https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
-#EXTINF:-1,Пятница
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 #EXTINF:-1,Пятница!
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
-#EXTINF:-1,Trace Sport Stars Russia (720p)
-https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8
 #EXTINF:-1,TV Centr (576p)
 http://31.148.5.241/kanal_10/index.m3u8
 #EXTINF:-1,TV Centr International (576p)
 https://stream8.cinerama.uz/1281/tracks-v1a1/mono.m3u8
+#EXTINF:-1,CCTV-Storm Music (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#EXTINF:-1,Channel One (Russia) Europa (480p)
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1,Classic Arts Showcase (720p)
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+#EXTINF:-1,Music Box Classic
+http://88.212.15.50/live/mb_classic/index.m3u8
+#EXTINF:-1,Music Box Dance
+http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1,Music Box Hits
+http://88.212.15.50/live/mb_hits/index.m3u8
+#EXTINF:-1,Music Box Sexy
+http://88.212.15.50/live/mb_sexy/index.m3u8
+#EXTINF:-1,FAN (HD)
+http://hlss.goodgame.ru/hls/157239.m3u8
+#EXTINF:-1,Cinema (Russia) (1080p)
+https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
+#EXTINF:-1,FREE ДОМ
+https://dash2.antik.sk/live/test_uatv/playlist.m3u8
+#EXTINF:-1,Baby Time (576p)
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1,Smotrim 100% Gorkogo (1080p)
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:-1,TV 21 (576p)
+http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1,TBN Armenia
+https://164475.gvideo.io/mpegts/164475_650646/master_mpegts.m3u8
+#EXTINF:-1,TV5 Monde Europe
+https://ott.tv5monde.com/Content/HLS/Live/channel(europe)/index.m3u8
