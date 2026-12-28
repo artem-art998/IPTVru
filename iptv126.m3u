@@ -33,8 +33,6 @@ http://tvoetv.space:8080/tvoetv/index.m3u8
 http://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1,Вот ТВ HD (Липецк)
 http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8?checkedby:iptvcat.com
-#EXTINF:-1,GLN 24 (Геленджик)
-http://serv25.vintera.tv:8081/gelendzhik/stream_1/playlist.m3u8
 #EXTINF:-1,Кино ТВ
 http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1,Большая Азия HD
@@ -179,8 +177,6 @@ http://live-3.otcnet.ru/sportivny/index.m3u8
 http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
 #EXTINF:-1,FON Music
 https://tntm.mediacdn.ru/cdn/tntmusic/tracks-v2a1/mono.ts.m3u8?filter.tracks=v1v2v3v4v5a1
-#EXTINF:-1,Русский иллюзион
-http://185.46.16.239:8000/Russkiy_Illyuzion
 #EXTINF:-1,Доктор
 http://45.11.139.43:8555/doctor/index.m3u8
 #EXTINF:-1,Наука
@@ -327,16 +323,12 @@ http://45.132.87.69:8080/cartoon_network/index.m3u8
 http://s45177.cdn.ngenix.net/hls/CH_R01_NEXTTV/variant.m3u8
 #EXTINF:-1,TVоя Тюмень
 http://rt-ural-tum-htlive.cdn.ngenix.net/hls/CH_R01_OTT_TVOYATUMEN/variant.m3u8
-#EXTINF:-1,Arpinet ITC
-http://timeshift.arpinet.am/237/index.m3u8
 #EXTINF:-1,Indiyskoye Kino (576p)
 http://188.113.190.12/329/index.m3u8
 #EXTINF:-1,Аква
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1,NikNik
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
-#EXTINF:-1,TV12
-http://185.221.213.254:8080/Mafia2/index.m3u8
 #EXTINF:-1,Kinowalk
 https://kinowalk.hopto.org/kinowalk_live
 #EXTINF:-1,Video_Prokat
@@ -347,14 +339,6 @@ https://kinowalk.hopto.org/blockbusterstime_live
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1,VB Русская Попса 80х-90х HD
 http://kinowalk.hopto.org/vbrusdancepops80_live
-#EXTINF:-1,TLC HD
-https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=zt8mwMb_91hEPnheOrmrYA&e=2088544021&scheme=https
-#EXTINF:-1,Discovery HD
-https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=0gTyYU1nCPUfvIhq4eUhjA&e=2088543960&scheme=https
-#EXTINF:-1,TERRA HD
-https://clck.ru/3V5PMR
-#EXTINF:-1,Travel channel HD
-https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=yQ7wg8PQuvWZ8aWClrmpQQ&e=2088589501&scheme=https
 #EXTINF:-1,SKY SPORT TENNIS HD
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=wGBhgILq0m_ruFoAZOBOBw&e=2074182087&scheme=https
 #EXTINF:-1,Зоопарк
@@ -493,7 +477,7 @@ http://kinowalk.hopto.org/moviebytes_live
 http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_TRAVEL/variant.m3u8
 #EXTINF:-1,WORLD HD (релакс)
 http://185.57.68.33:8091/232/tracks-v1a1/index.m3u8
-#EXTINF:-1,Арктик-ТВ HD
+#EXTINF:-1,Арктик-ТВ HD (Мурманск)
 https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R03_ARCTIC/variant.m3u8?version=2
 #EXTINF:-1,Новое Телевидение (Казахстан)
 https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
@@ -617,8 +601,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
 #EXTINF:-1,360TuneBox (1080p)
 https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
-#EXTINF:-1,365 (тест)
-http://185.46.16.239:8000/Paramount_Comedy
 #EXTINF:-1,Назад в СССР
 https://kinowalk.hopto.org/backtotheussr_live
 #EXTINF:-1,Загородный int HD
@@ -629,3 +611,23 @@ http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
 https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
 #EXTINF:-1,FashionTV Paris L'Original (1080p)
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1,BCU Fantastic HD
+http://kewsiy0q.rostelekom.xyz/iptv/AQ6XNYBP9ZMSPN/11032/index.m3u8
+#EXTINF:-1,Fast&FunBox HD
+https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
+#EXTINF:-1,Code Fashion TV
+https://cdn2.invivo.bg/Codefashion_5500/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Крым гостеприимный
+http://tv.ttk.mx:9204
+#EXTINF:-1,Сумико HD
+http://46.151.151.250:9133
+#EXTINF:-1,Atel tv
+https://iptv.atel.me/live/123/atel.m3u8
+#EXTINF:-1,TLC Finland
+https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
+#EXTINF:-1,TLC (Czech Republic)
+http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+#EXTINF:-1,Cartoon Network CEE Ukraine (576p)
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1,Viasat Epic Drama Ukraine (576p)
+http://195.189.60.253/118/index.m3u8
